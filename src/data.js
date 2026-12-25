@@ -63,158 +63,138 @@ export const tools = [
 
 export const works = [
 
-  // ---------- 01 GRAPHIC DESIGN ----------
-  // image: thumbnail shown on the card   (put file in /public/works/)
-  // full:  larger image shown on click  (optional)
-
+  // ---------- GRAPHIC DESIGN ----------
   {
-    id: 'night-market',
+    id: 'business-poster',
     title: 'Business Poster',
     category: 'Graphic Design',
     tools: ['Photoshop', 'Illustrator'],
     description: 'A set of event posters built on one grid and a two-colour system.',
-    image: '/images/1.jpeg',        // REPLACE
-    full: '/images/1.jpeg',    // REPLACE
+    image: '/images/1.jpeg',
+    full: '/images/1.jpeg',
   },
   {
-    id: 'lumen',
+    id: 'class-file-1',
     title: 'Class File Design',
     category: 'Graphic Design',
     tools: ['Illustrator', 'Figma'],
-    description: 'A file designed for a class',
-    image: '/images/2.jpeg',               // REPLACE
-    full: '/images/2.jpeg',           // REPLACE
+    description: 'A file designed for a class.',
+    image: '/images/2.jpeg',
+    full: '/images/2.jpeg',
   },
-
-    {
-    id: 'lumen',
+  {
+    id: 'banner-designs',
     title: 'Banner Designs',
     category: 'Graphic Design',
     tools: ['Illustrator', 'Figma'],
-    description: 'A file designed for a class',
-    image: '/images/3.jpeg',               // REPLACE
-    full: '/images/3.jpeg',           // REPLACE
+    description: 'Banner designs for various uses.',
+    image: '/images/3.jpeg',
+    full: '/images/3.jpeg',
   },
-
-    {
-    id: 'lumen',
+  {
+    id: 'class-file-2',
     title: 'Class File Design',
     category: 'Graphic Design',
     tools: ['Illustrator', 'Figma'],
-    description: 'A file designed for a class',
-    image: '/images/4.jpeg',               // REPLACE
-    full: '/images/4.jpeg',           // REPLACE
+    description: 'A file designed for a class.',
+    image: '/images/4.jpeg',
+    full: '/images/4.jpeg',
   },
-
-      {
-    id: 'lumen',
+  {
+    id: 'class-file-3',
     title: 'Class File Design',
     category: 'Graphic Design',
     tools: ['Illustrator', 'Figma'],
-    description: 'A file designed for a class',
-    image: '/images/5.jpeg',               // REPLACE
-    full: '/images/5.jpeg',           // REPLACE
+    description: 'A file designed for a class.',
+    image: '/images/5.jpeg',
+    full: '/images/5.jpeg',
   },
-
-        {
-    id: 'lumen',
+  {
+    id: 'class-file-4',
     title: 'Class File Design',
     category: 'Graphic Design',
     tools: ['Illustrator', 'Figma'],
-    description: 'A file designed for a class',
-    image: '/images/6.jpeg',               // REPLACE
-    full: '/images/6.jpeg',           // REPLACE
+    description: 'A file designed for a class.',
+    image: '/images/6.jpeg',
+    full: '/images/6.jpeg',
   },
-
-          {
-    id: 'lumen',
+  {
+    id: 'cv-template',
     title: 'CV Template Designs',
     category: 'Graphic Design',
     tools: ['Illustrator', 'Figma'],
-    description: 'CV Template designed for a person',
-    image: '/images/7.jpeg',               // REPLACE
-    full: '/images/7.jpeg',           // REPLACE
+    description: 'CV template designed for a person.',
+    image: '/images/7.jpeg',
+    full: '/images/7.jpeg',
   },
-
-            {
-    id: 'lumen',
+  {
+    id: 'social-travel',
     title: 'Social Media Designs',
     category: 'Graphic Design',
     tools: ['Illustrator', 'Figma'],
-    description: 'Social media poster created for a travel agency',
-    image: '/images/8.jpeg',               // REPLACE
-    full: '/images/8.jpeg',           // REPLACE
+    description: 'Social media poster created for a travel agency.',
+    image: '/images/8.jpeg',
+    full: '/images/8.jpeg',
   },
-
-              {
-    id: 'lumen',
+  {
+    id: 'social-entertainment',
     title: 'Social Media Designs',
     category: 'Graphic Design',
     tools: ['Illustrator', 'Figma'],
-    description: 'Social media poster created for entertaintment purpose',
-    image: '/images/9.jpeg',               // REPLACE
-    full: '/images/9.jpeg',           // REPLACE
+    description: 'Social media poster created for entertainment purposes.',
+    image: '/images/9.jpeg',
+    full: '/images/9.jpeg',
   },
 
-  // ---------- 02 VIDEO EDITING ----------
-  // image: poster frame shown on the card  (put file in /public/works/)
-  // video: your video file in /public/works/  (MP4, a few tens of MB at most)
-  // embed: a YouTube or Vimeo link. Use either video or embed, not both.
-
+  // ---------- VIDEO EDITING ----------
   {
     id: 'city-pulse',
     title: 'City Pulse Cinematic Edit',
     category: 'Video Editing',
     tools: ['Premiere Pro', 'DaVinci Resolve'],
     description: 'A two-minute city film with a graded, low-contrast look.',
-    image: '/images/leo.PNG',   // REPLACE
-    video: '/videos/leo.mp4',          // REPLACE
-    // embed: 'https://www.youtube.com/embed/VIDEO_ID',
+    image: '/images/leo.PNG',
+    video: '/videos/leo.mp4',
   },
   {
-    id: 'launch-reel',
+    id: 'poya-video',
     title: 'Simple Poya Video',
     category: 'Video Editing',
     tools: ['Premiere Pro'],
-    description: 'A simple poya video made with pr',
-    image: '/images/madin.PNG',  // REPLACE
-    video: '/videos/madin.mp4',      // REPLACE
-    // embed: 'https://vimeo.com/...',       // or a Vimeo link
+    description: 'A simple poya video made with Premiere Pro.',
+    image: '/images/madin.PNG',
+    video: '/videos/madin.mp4',
   },
 
-  // ---------- 03 WEB DEVELOPMENT ----------
-  // url: your live site. The whole card opens it in a new tab.
-  // image: screenshot shown on the card  (put file in /public/images/)
-
+  // ---------- WEB DEVELOPMENT ----------
   {
-    id: 'atelier',
+    id: 'portfolio-website',
     title: 'Portfolio Website',
     category: 'Web Development',
-    tools: ['React', 'Tailwind CSS',],
-    description: 'A portfolio for an architecture studio with a fast, animated layout.',
-    image: '/images/mithun.png',             // REPLACE
-    url: 'https://mithunminsara.vercel.app',              // REPLACE
+    tools: ['React', 'Tailwind CSS'],
+    description: 'A portfolio website with a fast, animated layout.',
+    image: '/images/mithun.PNG',
+    url: 'https://mithunminsara.vercel.app',
   },
   {
-    id: 'northwind',
-    title: 'Clothing Brand(e-commerce)',
+    id: 'clothing-brand',
+    title: 'Clothing Brand (E-commerce)',
     category: 'Web Development',
     tools: ['React', 'Vite'],
-    description: 'A complete e-commerce website',
-    image: '/images/inkpulse.png',           // REPLACE
-    url: 'https://inkpulselk.netlify.app',              // REPLACE
+    description: 'A complete e-commerce website.',
+    image: '/images/inkpulse.png',
+    url: 'https://inkpulselk.netlify.app',
   },
-    {
-    id: 'northwind',
-    title: 'jewelry Brand(e-commerce)',
+  {
+    id: 'jewelry-brand',
+    title: 'Jewelry Brand (E-commerce)',
     category: 'Web Development',
-    tools: ['React', 'Vite','SQL'],
-    description: 'A complete e-commerce website',
-    image: '/images/anju.png',           // REPLACE
-    url: 'https://anjucrafts.netlify.app',              // REPLACE
+    tools: ['React', 'Vite', 'SQL'],
+    description: 'A complete e-commerce website.',
+    image: '/images/anju.png',
+    url: 'https://anjucrafts.netlify.app',
   },
 ]
-
 
 
 export const services = [
